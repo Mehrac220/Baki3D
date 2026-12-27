@@ -1,0 +1,6 @@
+{
+  "name": "BAKI 3D — 06 & 07",
+  "description": "Qürub çağında virtual Bakı küçələrində VAZ-2106 və VAZ-2107 ilə sərbəst sürüş və drift oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

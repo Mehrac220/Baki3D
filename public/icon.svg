@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b1230" />
+      <stop offset="48%" stop-color="#6b2e4d" />
+      <stop offset="76%" stop-color="#e86b4b" />
+      <stop offset="100%" stop-color="#f6b26b" />
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241c30" />
+      <stop offset="100%" stop-color="#120d1a" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)" />
+  <circle cx="256" cy="274" r="92" fill="#ffd180" opacity="0.92" />
+  <!-- Flame Towers silhouette -->
+  <path d="M180 318 C176 238, 198 158, 214 114 C228 164, 232 232, 224 318 Z" fill="#181124" />
+  <path d="M236 318 C236 220, 260 120, 276 74 C294 128, 302 224, 290 318 Z" fill="#181124" />
+  <path d="M298 318 C302 246, 322 178, 336 138 C346 186, 348 250, 338 318 Z" fill="#181124" />
+  <!-- Tower amber lights -->
+  <path d="M204 205 L212 162 L217 205 Z" fill="#e86b4b" opacity="0.85" />
+  <path d="M262 195 L274 126 L282 195 Z" fill="#f6b26b" opacity="0.9" />
+  <path d="M320 220 L330 182 L334 220 Z" fill="#00b5e2" opacity="0.7" />
+  <!-- Horizon road -->
+  <rect x="0" y="316" width="512" height="196" fill="url(#road)" />
+  <polygon points="236,316 276,316 392,512 120,512" fill="#2a2236" />
+  <polygon points="251,334 261,334 265,374 247,374" fill="#f6b26b" />
+  <polygon points="244,402 268,402 276,472 236,472" fill="#f6b26b" />
+  <!-- Flag accent bar -->
+  <rect x="136" y="476" width="80" height="8" rx="4" fill="#00b5e2" />
+  <rect x="216" y="476" width="80" height="8" rx="4" fill="#ef3340" />
+  <rect x="296" y="476" width="80" height="8" rx="4" fill="#509e2f" />
+  <!-- Bold badge -->
+  <text x="256" y="440" font-family="Arial, sans-serif" font-size="88" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">BAKI</text>
+</svg>
